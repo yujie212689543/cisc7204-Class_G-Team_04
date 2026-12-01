@@ -1,6 +1,13 @@
-.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
+.venv/
+venv/
+.env
 .DS_Store
-data/raw/
+Thumbs.db
+
+# Keep the Moodle report in the local submission package, but do not publish
+# student identifiers or the team photograph in the public repository.
+report/
